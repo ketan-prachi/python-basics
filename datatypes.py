@@ -1,6 +1,5 @@
-
+#Datatypes in python
 print("Numeric data Types (Used for numbers)")
-print("Integer")
 age=20
 print(age)
 #b]Float 
@@ -28,4 +27,6 @@ print(student["Name"])
 a=True
 b=False
 print(a)
-
+#4]SETS
+a={"Lotus","Rose","Jasmine","Marigold"}
+print(a)
